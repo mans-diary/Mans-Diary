@@ -1,0 +1,26 @@
+MAN'S DIARY — CATÁLOGO WEB
+
+CÓMO ABRIR EL PROYECTO EN VS CODE
+1. Descarga y descomprime el archivo ZIP.
+2. Abre Visual Studio Code.
+3. Selecciona Archivo > Abrir carpeta... y elige la carpeta "mans-diary-catalogo".
+4. En el panel izquierdo verás index.html, styles.css, script.js y la carpeta assets.
+5. Para visualizar la página, abre index.html en tu navegador. También puedes instalar la extensión "Live Server" en VS Code, hacer clic derecho sobre index.html y elegir "Open with Live Server".
+
+QUÉ HACE CADA ARCHIVO
+- index.html: estructura, textos, productos, enlaces sociales e imágenes.
+- styles.css: diseño visual, colores, tipografías y adaptación a celulares.
+- script.js: botones COMPRAR y mensajes personalizados de WhatsApp.
+- assets/: logo e imágenes de las tres camisetas.
+
+CAMBIAR EL NÚMERO DE WHATSAPP
+Abre script.js y cambia el valor de WHATSAPP_NUMBER. Usa el formato internacional sin +, espacios ni guiones. Para Ecuador, el número configurado es 593982276587.
+
+CAMBIAR PRODUCTOS
+En index.html busca cada bloque <article class="product-card">. Allí puedes cambiar el nombre, las tallas, el precio y el archivo de imagen. Los nombres de las imágenes actuales están dentro de assets/.
+
+CAMBIAR REDES SOCIALES
+En index.html busca los enlaces de Instagram y TikTok en el footer y reemplaza sus URL si en el futuro cambian.
+
+NOTA
+El catálogo es una página estática: no procesa pagos ni descuenta inventario. El botón COMPRAR abre WhatsApp con el mensaje listo para enviar; el cliente debe pulsar Enviar en WhatsApp.
