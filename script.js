@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = '593982276587';
+const WHATSAPP_NUMBER = '593981402967';
 
 // Cada botón prepara un mensaje con el color del producto seleccionado.
 document.querySelectorAll('.buy-button').forEach((button) => {
